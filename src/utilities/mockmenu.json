@@ -1,0 +1,301 @@
+{
+  "data": {
+    "cards": [
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                {
+                  "card": {
+                    "card": {
+                      "title": "Veg Appetizers",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "info": {
+                              "id": "101",
+                              "name": "Paneer Tikka",
+                              "description": "Grilled paneer cubes with spices.",
+                              "imageId": "veg1",
+                              "price": 29900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.4",
+                                  "ratingCountV2": "120"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "102",
+                              "name": "Veg Spring Rolls",
+                              "description": "Crispy rolls stuffed with veggies.",
+                              "imageId": "veg2",
+                              "price": 19900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.2",
+                                  "ratingCountV2": "85"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "103",
+                              "name": "Hara Bhara Kabab",
+                              "description": "Spinach and peas patties.",
+                              "imageId": "veg3",
+                              "price": 17900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCountV2": "90"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+
+                {
+                  "card": {
+                    "card": {
+                      "title": "Veg Main Course",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "info": {
+                              "id": "104",
+                              "name": "Paneer Butter Masala",
+                              "description": "Creamy tomato-based paneer curry.",
+                              "imageId": "veg4",
+                              "price": 34900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCountV2": "200"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "105",
+                              "name": "Veg Biryani",
+                              "description": "Aromatic rice with vegetables.",
+                              "imageId": "veg5",
+                              "price": 27900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCountV2": "150"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "106",
+                              "name": "Dal Makhani",
+                              "description": "Creamy black lentils slow cooked.",
+                              "imageId": "veg6",
+                              "price": 25900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCountV2": "180"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "107",
+                              "name": "Aloo Gobi",
+                              "description": "Potato and cauliflower curry.",
+                              "imageId": "veg7",
+                              "price": 22900,
+                              "isVeg": 1,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.1",
+                                  "ratingCountV2": "70"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+
+                {
+                  "card": {
+                    "card": {
+                      "title": "Non-Veg Appetizers",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "info": {
+                              "id": "201",
+                              "name": "Chicken Tikka",
+                              "description": "Grilled boneless chicken pieces.",
+                              "imageId": "nonveg1",
+                              "price": 34900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.5",
+                                  "ratingCountV2": "140"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "202",
+                              "name": "Fish Fry",
+                              "description": "Crispy fried fish with spices.",
+                              "imageId": "nonveg2",
+                              "price": 39900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.3",
+                                  "ratingCountV2": "110"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "203",
+                              "name": "Mutton Seekh Kebab",
+                              "description": "Minced mutton skewers grilled.",
+                              "imageId": "nonveg3",
+                              "price": 42900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCountV2": "95"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+
+                {
+                  "card": {
+                    "card": {
+                      "title": "Non-Veg Main Course",
+                      "itemCards": [
+                        {
+                          "card": {
+                            "info": {
+                              "id": "204",
+                              "name": "Butter Chicken",
+                              "description": "Creamy chicken curry.",
+                              "imageId": "nonveg4",
+                              "price": 44900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.8",
+                                  "ratingCountV2": "250"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "205",
+                              "name": "Chicken Biryani",
+                              "description": "Spiced rice with chicken.",
+                              "imageId": "nonveg5",
+                              "price": 39900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.7",
+                                  "ratingCountV2": "300"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "206",
+                              "name": "Mutton Rogan Josh",
+                              "description": "Rich Kashmiri mutton curry.",
+                              "imageId": "nonveg6",
+                              "price": 49900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.6",
+                                  "ratingCountV2": "160"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "card": {
+                            "info": {
+                              "id": "207",
+                              "name": "Egg Curry",
+                              "description": "Boiled eggs in spicy gravy.",
+                              "imageId": "nonveg7",
+                              "price": 24900,
+                              "ratings": {
+                                "aggregatedRating": {
+                                  "rating": "4.2",
+                                  "ratingCountV2": "80"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}
